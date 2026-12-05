@@ -154,7 +154,7 @@ Python 3.11+
 Pandas / NumPy
 DataFrame 操作 + 数学运算
 数据接口
-baostock / Tushare
+baostock 
 免费 A 股历史行情
 可视化
 Matplotlib
@@ -170,5 +170,4 @@ MIT License — 开源自用均可，欢迎交流和复用！
 ￼
 👨‍💻 作者
 • 大一学生自学项目
-• 为考研复试准备的实战案例
 • 欢迎在 GitHub提 Issue或在群里讨论！
