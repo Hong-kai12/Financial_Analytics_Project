@@ -1,0 +1,66 @@
+# ============= Python =============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ============= Virtual Environment =============
+venv/
+ENV/
+env/
+.env/
+
+# ============= IDE =============
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# ============= Jupyter Notebook =============
+.ipynb_checkpoints/
+
+# ============= 环境配置 =============
+.env
+.env.local
+
+# ============= 数据文件 =============
+data/raw/*.csv
+data/processed/*.parquet
+output/*.png
+output/*.html
+output/*.jpg
+
+# ============= 测试缓存 =============
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ============= macOS =============
+.DS_Store
+
+# ============= Windows =============
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============= 临时文件 =============
+*.tmp
+*.temp
