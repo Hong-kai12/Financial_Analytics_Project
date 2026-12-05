@@ -1,6 +1,9 @@
 """风险指标计算模块"""
 import numpy as np
 import pandas as pd
+import matplotlib.pyplot as plt
+plt.rcParams['font.sans-serif'] = ['SimHei']
+plt.rcParams['axes.unicode_minus'] = False
 def calc_daily_returns(price_df):
     """计算日收益率
     

@@ -5,6 +5,8 @@
 - 函数接收的输入全是数据，不是股票名或原始价格
 """
 import matplotlib.pyplot as plt
+plt.rcParams['font.sans-serif'] = ['SimHei']  
+plt.rcParams['axes.unicode_minus'] = False
 import numpy as np
 def plot_cumulative_returns(daily_returns, save_path='output/cumulative_returns.png'):
     """
