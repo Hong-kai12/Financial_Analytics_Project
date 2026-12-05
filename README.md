@@ -19,6 +19,7 @@
 ## 🚀 快速开始
 
 ### 安装依赖
+"请先确保已安装 Python 3.11+，可以通过 python --version 检查"
 
 ```bash
 pip install -r requirements.txt
