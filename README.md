@@ -100,6 +100,36 @@ Copy code
 Python 版本兼容性
 推荐使用 Python 3.11.x 或 3.12.x LTS，因为本项目在 3.14+ 版本遇到过兼容性问题。
 ￼
+## 🖥️ 跨平台兼容性说明
+
+### Windows 用户
+- ✅ **无需额外配置**，自动支持中文字体显示
+
+### macOS 用户
+本项目的 Matplotlib 可视化模块默认使用 SimHei（黑体），但 macOS 系统没有该字体。
+
+#### 解决方案：修改代码中的字体（推荐）
+
+在项目根目录打开 `src/visualizer.py`，找到文件头部这行代码：
+
+```python
+plt.rcParams['font.sans-serif'] = ['SimHei']  # ← macOS 上需要改
+# 选项 A: 苹方（PingFang SC）- 推荐使用
+plt.rcParams['font.sans-serif'] = ['PingFang SC']
+
+# 选项 B: STHeiti（华文黑体）
+plt.rcParams['font.sans-serif'] = ['STHeiti']
+
+### LINUX 用户
+本项目的 Matplotlib 可视化模块默认使用 SimHei（黑体），但 LINUX 系统没有该字体。
+
+#### 解决方案：修改代码中的字体（推荐）
+
+在项目根目录打开 `src/visualizer.py`，找到文件头部这行代码：
+
+```python
+plt.rcParams['font.sans-serif'] = ['WenQuanYi Micro Hei']
+
 💡 扩展建议
 你可以在这个基础上继续完善：
 添加双均线策略回测模块
