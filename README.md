@@ -166,6 +166,9 @@ Copy table
 Expand table
 ￼
 📄 License
+
+<img width="3570" height="1770" alt="e3776a89d0125e76e393becdbfaa6da4" src="https://github.com/user-attachments/assets/4d269e6c-153b-4e09-a4fc-6eeb600ca3cf" />
+
 MIT License — 开源自用均可，欢迎交流和复用！
 ￼
 👨‍💻 作者
