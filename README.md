@@ -1,3 +1,6 @@
+![Tests](https://img.shields.io/badge/tests-4_passed-blue?style=for-the-badge&logo=pytest)
+![Python](https://img.shields.io/badge/python-3.11+-blue.svg?style=for-the-badge)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 # 📈 股票数据分析与风险评估系统
 
 ## 🎯 项目简介
@@ -16,6 +19,7 @@
 ## 🚀 快速开始
 
 ### 安装依赖
+"请先确保已安装 Python 3.11+，可以通过 python --version 检查"
 
 ```bash
 pip install -r requirements.txt
